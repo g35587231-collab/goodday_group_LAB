@@ -1,0 +1,13 @@
+# 好日子集團資料治理 LAB Python 相依套件
+# 用法：pip install -r requirements.txt
+#
+# 註：self_check.py 與所有關卡題目皆可使用 Python 標準函式庫完成
+# （csv、json、sqlite3、hashlib、re 等）。
+# 系統工具 sqlite3 CLI、jq、unzip 請依作業系統套件管理器安裝（見 setup.sh）。
+
+# 選用：資料處理與分析（對應 setup.sh 中的 pip install pandas）
+pandas
+
+# 選用：CSV 命令列工具組（csvlook、csvstat、csvcut、csvgrep、csvsql 等）
+# setup.sh 在 Ubuntu 以 apt-get 安裝；若在 Windows / macOS 或獨立 venv 中使用可透過 pip 安裝
+csvkit
